@@ -1,5 +1,6 @@
 // Google Giriş & Neon DB Konuşma Geçmişi + Sayfa Yönlendirici
 const AUTH_KEY = 'sohbet-kurgu-user';
+const LOCAL_HIST_KEY = 'sohbet-kurgu-history';
 
 let googleClientId = window.GOOGLE_CLIENT_ID || '';
 let apiAvailable = false;
@@ -151,8 +152,21 @@ function renderHistoryLists() {
   buildList($('editorHistoryList'));
 }
 
+function readLocalHistory() {
+  try { return JSON.parse(localStorage.getItem(LOCAL_HIST_KEY) || '[]'); } catch { return []; }
+}
+
+function writeLocalHistory(items) {
+  try { localStorage.setItem(LOCAL_HIST_KEY, JSON.stringify(items.slice(0, 50))); } catch {}
+}
+
 async function fetchHistory() {
-  if (!apiAvailable || !dbEnabled || !currentUser) return;
+  if (!currentUser) return;
+  if (!apiAvailable || !dbEnabled) {
+    historyItems = readLocalHistory().map(({ id, title, kind, messageCount, updatedAt }) => ({ id, title, kind, messageCount, updatedAt }));
+    renderHistoryLists();
+    return;
+  }
   try {
     const r = await fetch('/api/conversations');
     if (r.ok) {
@@ -169,6 +183,11 @@ window.refreshHistoryUI = () => {
 };
 
 async function openConversation(id) {
+  if (!apiAvailable || !dbEnabled) {
+    const found = readLocalHistory().find(x => x.id === id);
+    if (found?.data) window.openLoadedConversation?.(found.id, found.data);
+    return;
+  }
   try {
     const r = await fetch(`/api/conversations/${encodeURIComponent(id)}`);
     if (!r.ok) return;
@@ -181,6 +200,12 @@ async function openConversation(id) {
 
 async function deleteConversation(id) {
   if (!confirm('Bu konuşma geçmişten kalıcı olarak silinsin mi?')) return;
+  if (!apiAvailable || !dbEnabled) {
+    writeLocalHistory(readLocalHistory().filter(x => x.id !== id));
+    historyItems = historyItems.filter(x => x.id !== id);
+    renderHistoryLists();
+    return;
+  }
   try {
     const r = await fetch(`/api/conversations/${encodeURIComponent(id)}`, { method: 'DELETE' });
     if (r.ok) {
@@ -191,7 +216,24 @@ async function deleteConversation(id) {
 }
 
 window.saveProjectToCloud = (project, projectId) => {
-  if (!apiAvailable || !dbEnabled || !currentUser || !project || !projectId) return;
+  if (!currentUser || !project || !projectId) return;
+  if (!apiAvailable || !dbEnabled) {
+    const kind = project.type === 'group' ? 'group' : 'dm';
+    const title = (kind === 'group' ? project.group?.name : project.people?.[0]?.name)?.trim() || 'İsimsiz sohbet';
+    const entry = {
+      id: projectId,
+      title,
+      kind,
+      messageCount: Array.isArray(project.messages) ? project.messages.length : 0,
+      updatedAt: new Date().toISOString(),
+      data: project,
+    };
+    const next = [entry, ...readLocalHistory().filter(x => x.id !== projectId)];
+    writeLocalHistory(next);
+    historyItems = next.map(({ id, title, kind, messageCount, updatedAt }) => ({ id, title, kind, messageCount, updatedAt }));
+    renderHistoryLists();
+    return;
+  }
   clearTimeout(saveTimer);
   saveTimer = setTimeout(async () => {
     try {
@@ -246,7 +288,9 @@ function initGoogleSignIn() {
   } else {
     fallback.hidden = false;
     wrap.replaceChildren();
-    hint.textContent = 'Önizleme modu: Gerçek Google girişi için .env dosyasına GOOGLE_CLIENT_ID ekleyin.';
+    hint.textContent = apiAvailable
+      ? 'Önizleme modu: Gerçek Google girişi için .env dosyasına GOOGLE_CLIENT_ID ekleyin.'
+      : 'Anında erişim: Hızlı girişle hemen editöre geçebilir, sohbetlerinizi ve geçmişinizi tarayıcınızda saklayabilirsiniz.';
   }
 }
 

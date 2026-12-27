@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://sohbetkurgu.app/sitemap.xml
+Sitemap: https://yuxelmurat.github.io/WpRoll/sitemap.xml
