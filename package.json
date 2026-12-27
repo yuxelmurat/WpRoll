@@ -1,8 +1,8 @@
 {
-  "name": "sohbet-kurgu",
+  "name": "wproll",
   "version": "1.0.0",
   "private": true,
-  "description": "Sohbet Kurgu SaaS — Gerçekçi sohbet videoları ve ekran görüntüleri",
+  "description": "WpRoll — Sohbetten Video Oluşturucu (1080x1920 MP4 & PNG)",
   "scripts": {
     "start": "node server.js",
     "test": "node test.js"

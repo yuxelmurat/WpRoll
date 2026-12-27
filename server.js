@@ -280,6 +280,6 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`Sohbet Kurgu sunucusu http://localhost:${PORT} adresinde çalışıyor`);
+  console.log(`WpRoll sunucusu http://localhost:${PORT} adresinde çalışıyor`);
   console.log(`Google OAuth: ${GOOGLE_CLIENT_ID ? 'Aktif' : 'Önizleme (.env eksik)'} | Neon DB: ${sql ? 'Bağlı' : 'Devre dışı (.env eksik)'}`);
 });

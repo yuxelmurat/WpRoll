@@ -56,7 +56,7 @@ const BLOG_POSTS = [
       'Kısa dikey video artık yalnızca bir trend değil, dijital tüketimin ana omurgası. Sektör derlemelerine göre kısa biçimli videolar (YouTube Shorts, TikTok ve Instagram Reels) bugün sosyal medyada geçirilen toplam sürenin %58’inden fazlasını tek başına domine ediyor ve uzun videolara kıyasla ortalama 2,5 kat daha yüksek etkileşim üretiyor.',
       'Resmî platform açıklamaları bu ölçeği net biçimde doğruluyor: YouTube Shorts Mart 2024’te günlük 70 milyar izlenmeyi geride bırakmıştı; 2025 ortasında Cannes Lions’ta YouTube CEO’su Neal Mohan tarafından açıklanan verilere göre Shorts artık günlük 200 milyar izlenmenin üzerine çıkmış durumda. DataReportal’ın mobil kullanım analizlerinde ise küresel Android kullanıcılarının TikTok’ta ayda ortalama yaklaşık 35 saat (günde ~1 saat 37 dakika ve günde ~12 oturum), Instagram’da ise günde ortalama 1 saat 13 dakika vakit geçirdiği görülüyor.',
       'Peki bu devasa izlenme havuzunda neden özellikle komik sohbet kurguları öne çıkıyor? Çünkü sosyal medya algoritmaları iki sinyale ödül verir: ilk 3 saniyede tutma (retention) ve paylaşma/tekrar izleme (replay). İki kişinin ya da bir arkadaş grubunun mesajlaşması, izleyicide anında “acaba devamında ne yazacak?” merakı uyandırır. Üstelik 7–15 saniyelik tempolu bir diyalog bittiğinde izleyici farkında olmadan videoyu ikinci kez izler; bu da TikTok ve Reels algoritmalarında organik keşfet patlamasını tetikler.',
-      'Sohbet Kurgu, tam olarak bu ritmi yakalamak için tasarlandı: Okuma hızını 1.4× veya 2× seçtiğinizde balonlar 15–30 saniyelik altın etkileşim penceresine oturur; “yazıyor…” göstergesi ise izleyicinin dikkatini son mesaja kadar ekranda tutar.',
+      'WpRoll, tam olarak bu ritmi yakalamak için tasarlandı: Okuma hızını 1.4× veya 2× seçtiğinizde balonlar 15–30 saniyelik altın etkileşim penceresine oturur; “yazıyor…” göstergesi ise izleyicinin dikkatini son mesaja kadar ekranda tutar.',
     ],
   },
   {
@@ -69,18 +69,18 @@ const BLOG_POSTS = [
     keywords: ['sahte whatsapp konuşması yapma', 'whatsapp video oluşturucu', '1080x1920 dikey video', 'reels sohbet videosu'],
     paragraphs: [
       'Geleneksel yöntemlerle sohbet videosu hazırlamak için iki ayrı telefon kullanmak, sahte hesaplar açmak, ekran kaydı alıp saatlerce kurgu programında hızlandırmak gerekirdi. Üstelik en ufak bir yazım hatasında tüm ekran kaydını baştan almak zorunda kalırdınız.',
-      'Sohbet Kurgu ile bu süreç 2 dakikaya iner. İlk adımda İkili Sohbet veya 30 kişiye kadar Grup Konuşması seçip isimleri ve profil fotoğraflarını belirlersiniz. Konuşmanın başlangıç saatini girdiğinizde sistem her 6 mesajda saati otomatik 1 dakika ilerletir; isterseniz tek bir mesaja özel saat vererek “saat çapası” oluşturabilirsiniz.',
+      'WpRoll ile bu süreç 2 dakikaya iner. İlk adımda İkili Sohbet veya 30 kişiye kadar Grup Konuşması seçip isimleri ve profil fotoğraflarını belirlersiniz. Konuşmanın başlangıç saatini girdiğinizde sistem her 6 mesajda saati otomatik 1 dakika ilerletir; isterseniz tek bir mesaja özel saat vererek “saat çapası” oluşturabilirsiniz.',
       'Diyaloğu yazarken arada unuttuğunuz bir cümle olursa “Altına mesaj ekle” düğmesiyle tam araya yeni balon yerleştirebilirsiniz. Hazır olduğunuzda sağ panelden Kare Hızı (10, 30 veya 60 FPS) ve Okuma Hızını seçip “Gerçek zamanlı yazışma” düğmesine basmanız yeterlidir. Tarayıcınız donanım hızlandırmalı WebCodecs motoruyla filigransız 1080×1920 MP4 dosyasını saniyeler içinde üretir.',
     ],
   },
   {
-    id: 'sohbet-kurgu-kullanim-alanlari',
+    id: 'wproll-kullanim-alanlari',
     cat: 'Strateji',
     readTime: '4 dk okuma',
     date: 'Aralık 2026',
-    title: 'Sohbet Kurgu Nerelerde Kullanılır? İçerik Üreticilerinden Ajanslara 8 Farklı Alan',
+    title: 'WpRoll Nerelerde Kullanılır? İçerik Üreticilerinden Ajanslara 8 Farklı Alan',
     excerpt: 'Sadece komedi kanalları değil; performans pazarlamacıları, dil eğitmenleri ve podcast yayıncıları da diyalog formatıyla yüksek dönüşüm elde ediyor.',
-    keywords: ['sohbet kurgu kullanım alanları', 'ugc reklam kreatifleri', 'texting story türkçe', 'eğitim diyalog videosu'],
+    keywords: ['wproll kullanım alanları', 'ugc reklam kreatifleri', 'texting story türkçe', 'eğitim diyalog videosu'],
     paragraphs: [
       'Mesajlaşma arayüzü, modern insanın günde onlarca kez baktığı en tanıdık görsel dildir. Bu yüzden izleyicinin beyni sohbet balonlarını gördüğünde “bu bir reklam veya sunum” savunmasını indirir ve doğrudan metni okumaya başlar.',
       '1) Komedi & Mizah Kanalları: Ev sahibi–kiracı, kargo kuryesi, halı saha veya ofis grubu skeçleri. 2) Dijital Ajanslar & UGC Reklamları: Marka–müşteri diyaloğu üzerinden ürünün faydasını doğal biçimde anlatan performans reklamları. 3) Instagram Carousel Gönderileri: Balonları ortadan kesmeyen sayfa sayfa PNG çıktılarıyla yüksek kaydetme oranları.',
@@ -98,7 +98,7 @@ const BLOG_POSTS = [
     paragraphs: [
       'Sosyal medya analiz raporları, TikTok’ta genel organik etkileşim oranının %2,0–%2,8 bandında seyrettiğini, ancak 15–30 saniyelik optimize edilmiş içeriklerde ve özellikle komedi nişinde bu oranın %5–%6 seviyelerine kadar çıktığını gösteriyor. YouTube Shorts tarafında ise kanal büyüklüğüne göre ortalama %3–%5 etkileşim oranları yakalanıyor.',
       'Komedi videolarında başarıyı belirleyen en kritik metrik “izlenme tamamlama oranı”dır. Uzun bir giriş yerine ilk balonda çatışmayı verip (örneğin “Bu ay kirayı 28 bin yapalım”), 5–6 mesaj içinde esprili finali (punchline) patlatmak izleyicinin videoyu sonuna kadar izlemesini garantiler.',
-      'Sohbet Kurgu’nun editöründe bu süreyi tahmin etmenize gerek yok: Sağ paneldeki “Gerçek zamanlı yazışma” düğmesinin yanında videonun kaç saniye süreceği anlık olarak hesaplanır. Süre 20 saniyeyi aşıyorsa Okuma Hızını “Hızlı”ya çekerek tempoyu anında sıkılaştırabilirsiniz.',
+      'WpRoll’un editöründe bu süreyi tahmin etmenize gerek yok: Sağ paneldeki “Gerçek zamanlı yazışma” düğmesinin yanında videonun kaç saniye süreceği anlık olarak hesaplanır. Süre 20 saniyeyi aşıyorsa Okuma Hızını “Hızlı”ya çekerek tempoyu anında sıkılaştırabilirsiniz.',
     ],
   },
   {
@@ -111,7 +111,7 @@ const BLOG_POSTS = [
     keywords: ['grup sohbeti videosu', 'sahte whatsapp grubu', 'çoklu karakter diyalog', 'halı saha whatsapp kurgusu'],
     paragraphs: [
       'İkili sohbetler hızlı şaka ve gerilim için idealdir; ancak grup konuşmaları kaotik komedinin zirvesidir. Halı saha grubu, tatil planı grubu, apartman yöneticisi grubu veya cuma akşamı ofis grubu gibi senaryolar izleyicinin kendi arkadaş çevresini etiketlemesine (tag) yol açar.',
-      'Grup kurgularken en önemli nokta karakterlerin anında ayırt edilmesidir. Sohbet Kurgu her katılımcı için farklı bir isim rengi atar ve ilk mesajda profil avatarını gösterir. Kısa ve net isimler (“Murat Bey (Müdür)”, “Caner”) kullanmak mobil ekranda okunabilirliği artırır.',
+      'Grup kurgularken en önemli nokta karakterlerin anında ayırt edilmesidir. WpRoll her katılımcı için farklı bir isim rengi atar ve ilk mesajda profil avatarını gösterir. Kısa ve net isimler (“Murat Bey (Müdür)”, “Caner”) kullanmak mobil ekranda okunabilirliği artırır.',
       'Ayrıca gerçekçi bir akış için art arda aynı kişiden iki kısa balon göndermek, ardından başka bir karakterin araya girmesini sağlamak gerçek WhatsApp grup dinamiğini birebir yansıtır.',
     ],
   },
@@ -122,16 +122,17 @@ const BLOG_POSTS = [
     date: 'Aralık 2026',
     title: 'Seri İçerik Üretimi: Geçmiş Sohbetleri Neon Bulutta Saklama ve Revize Etme',
     excerpt: '5–10 gün önce hazırladığınız bir sohbet senaryosunu tek tıkla geri açın, final mesajını değiştirip yeni bir Reels videosu olarak dışa aktarın.',
-    keywords: ['sohbet geçmişi kaydetme', 'texting story serisi', 'bulut senkronizasyonu', 'neon postgres sohbet kurgu'],
+    keywords: ['sohbet geçmişi kaydetme', 'texting story serisi', 'bulut senkronizasyonu', 'neon postgres wproll'],
     paragraphs: [
       'Bir sohbet videosu serisi yaptığınızda izleyiciler genellikle “Part 2 gelsin!” veya “Alternatif sonu ne olurdu?” yorumları yapar. Önceki konuşmayı sıfırdan tekrar yazmak yerine mevcut kurguyu revize etmek büyük zaman kazandırır.',
-      'Google hesabınızla Sohbet Kurgu’ya giriş yaptığınızda oluşturduğunuz her konuşma Neon Postgres bulut veritabanında otomatik olarak saklanır. Editörün sağ panelindeki veya kurulum ekranındaki “Geçmiş konuşmalar” listesinden 5–10 gün önceki bir sohbeti tek tıkla açabilir, araya yeni mesaj ekleyebilir ve anında yeni MP4 çıktısı alabilirsiniz.',
+      'Google hesabınızla WpRoll’a giriş yaptığınızda oluşturduğunuz her konuşma Neon Postgres bulut veritabanında otomatik olarak saklanır. Editördeki “Geçmiş konuşmalar” listesinden 5–10 gün önceki bir sohbeti tek tıkla açabilir, araya yeni mesaj ekleyebilir ve anında yeni MP4 çıktısı alabilirsiniz.',
     ],
   },
 ];
 
 const SEO_KEYWORDS = [
-  'sohbet kurgu',
+  'wproll',
+  'sohbetten video oluşturucu',
   'sahte whatsapp konuşması yapma',
   'sohbet videosu oluşturucu',
   'whatsapp kurgu videosu',

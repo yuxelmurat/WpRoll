@@ -326,7 +326,7 @@ $('googleFallbackBtn').onclick = () => {
   completeSignIn({
     id: 'demo-google-user',
     name: 'Misafir Kullanıcı',
-    email: 'demo@sohbetkurgu.app',
+    email: 'demo@wproll.app',
     picture: avatarSvg('MK', '#171a2e'),
   });
 };

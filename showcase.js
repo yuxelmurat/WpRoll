@@ -257,8 +257,8 @@ function initShowcase() {
 const FAQS = [
   {
     cat: 'Genel',
-    q: '1. Sohbet Kurgu tam olarak nedir ve ne işe yarar?',
-    a: 'Sohbet Kurgu; hikâye anlatıcıları, içerik üreticileri, sosyal medya yöneticileri ve senaristler için gerçekçi ikili veya grup sohbeti videoları ve ekran görüntüleri üreten bir SaaS uygulamasıdır.',
+    q: '1. WpRoll tam olarak nedir ve ne işe yarar?',
+    a: 'WpRoll (Sohbetten Video Oluşturucu); hikâye anlatıcıları, içerik üreticileri, sosyal medya yöneticileri ve senaristler için gerçekçi ikili veya grup sohbeti videoları ve ekran görüntüleri üreten bir SaaS uygulamasıdır.',
   },
   {
     cat: 'Genel',
@@ -368,11 +368,11 @@ const FAQS = [
   {
     cat: 'Büyüme & SEO',
     q: '23. TikTok’ta “Texting Story” (yazışma hikâyesi) akımı için uygun mu?',
-    a: 'Kesinlikle. Sohbet Kurgu doğrudan 1080×1920 dikey Full HD formatta “yazıyor…” göstergeli gerçek zamanlı MP4 ürettiği için Türkiye’de ve globalde popüler olan Texting Story formatına birebir uyumludur.',
+    a: 'Kesinlikle. WpRoll doğrudan 1080×1920 dikey Full HD formatta “yazıyor…” göstergeli gerçek zamanlı MP4 ürettiği için Türkiye’de ve globalde popüler olan Texting Story formatına birebir uyumludur.',
   },
   {
     cat: 'Kullanım Alanları',
-    q: '24. Dijital ajanslar ve markalar Sohbet Kurgu’yu reklamlarda nasıl kullanabilir?',
+    q: '24. Dijital ajanslar ve markalar WpRoll’u reklamlarda nasıl kullanabilir?',
     a: 'Performans pazarlamasında kullanıcı üretimi (UGC) tarzı, doğal görünümlü diyalog reklamları klasik kurumsal reklamlara kıyasla çok daha yüksek etkileşim alır. Müşteri–marka veya arkadaş grubu sohbetiyle ürün hikâyesi anlatılabilir.',
   },
   {
@@ -393,12 +393,12 @@ const FAQS = [
   {
     cat: 'Video & Çıktı',
     q: '28. Çıktılarda filigran (watermark) oluyor mu?',
-    a: 'Hayır. Sohbet Kurgu ile ürettiğiniz 1080×1920 MP4 videolarda ve PNG ekran görüntülerinde herhangi bir köşe filigranı bulunmaz.',
+    a: 'Hayır. WpRoll ile ürettiğiniz 1080×1920 MP4 videolarda ve PNG ekran görüntülerinde herhangi bir köşe filigranı bulunmaz.',
   },
   {
     cat: 'Video & Çıktı',
     q: '29. Arka plana ses veya müzik nasıl ekleyebilirim?',
-    a: 'Sohbet Kurgu temiz, yüksek kaliteli 1080×1920 MP4 görüntüsü üretir. İndirdiğiniz MP4’ü CapCut, Reels veya TikTok editörüne atıp saniyeler içinde trend ses efekti veya bildirim sesi ekleyebilirsiniz.',
+    a: 'WpRoll temiz, yüksek kaliteli 1080×1920 MP4 görüntüsü üretir. İndirdiğiniz MP4’ü CapCut, Reels veya TikTok editörüne atıp saniyeler içinde trend ses efekti veya bildirim sesi ekleyebilirsiniz.',
   },
   {
     cat: 'Genel',

@@ -194,13 +194,22 @@ progress { width: 100%; accent-color: var(--rec); }
 }
 .brand {
   display: inline-flex; align-items: center; gap: 10px;
-  font-weight: 800; font-size: 18px; letter-spacing: -.02em; text-decoration: none; color: var(--ink);
+  text-decoration: none; color: var(--ink);
 }
-.brand-mark {
-  width: 28px; height: 28px; border-radius: 8px 8px 8px 2px;
-  background: linear-gradient(135deg, #1daa61, #0f7a43);
-  box-shadow: 0 2px 8px rgba(29, 170, 97, .35);
+.brand-icon {
+  width: 36px; height: 36px; border-radius: 10px; object-fit: cover;
+  box-shadow: 0 2px 8px rgba(15, 148, 104, .22);
 }
+.brand-text { display: grid; line-height: 1.05; }
+.brand-word { font-weight: 800; font-size: 19px; letter-spacing: -.03em; }
+.brand-word b { color: #142336; font-weight: 800; }
+.brand-word span { color: #0f9468; }
+.brand-word.large { font-size: 30px; }
+.brand-sub {
+  font-size: 9px; font-weight: 700; letter-spacing: .09em; color: #142336; opacity: .82;
+}
+.login-brand { display: grid; justify-items: center; gap: 4px; margin-bottom: 4px; }
+.login-logo-img { width: 64px; height: 64px; border-radius: 16px; object-fit: cover; margin-bottom: 4px; }
 .nav-links { display: flex; align-items: center; gap: 22px; }
 .nav-links a {
   text-decoration: none; color: var(--soft); font-weight: 500; font-size: 15px;

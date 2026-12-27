@@ -109,7 +109,7 @@ function defaultProject() {
 
 function syncHeaderAndWho() {
   const chat = project.type === 'group' ? project.group : project.people[0];
-  $('title').textContent = (chat?.name || '').trim() || 'Sohbet Kurgu';
+  $('title').textContent = (chat?.name || '').trim() || 'WpRoll';
   const curWho = $('who').value || '0';
   $('who').replaceChildren(new Option('Ben', 0), ...project.people.map((x, i) => new Option(x.name || `Kişi ${i + 1}`, i + 1)));
   $('who').value = +curWho <= project.people.length ? curWho : '0';
