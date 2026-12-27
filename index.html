@@ -74,24 +74,28 @@
       <img src="assets/wproll-icon.jpg" alt="" class="brand-icon">
       <span class="brand-text">
         <span class="brand-word"><b>Wp</b><span>Roll</span></span>
-        <small class="brand-sub">SOHBETTEN VİDEO OLUŞTURUCU</small>
+        <small class="brand-sub" data-i18n="brandSub">SOHBETTEN VİDEO OLUŞTURUCU</small>
       </span>
     </a>
     <nav class="nav-links" aria-label="Ana menü">
-      <a href="#/" data-route="landing">Ana Sayfa</a>
-      <a href="#/ozellikler" data-scroll="ozellikler">Özellikler</a>
-      <a href="#/ornekler" data-scroll="ornekler">Örnekler</a>
-      <a href="#/blog" data-route="blog">Blog &amp; Rehberler</a>
-      <a href="#/sss" data-route="faq">S.S.S.</a>
+      <a href="#/" data-route="landing" data-i18n="navHome">Ana Sayfa</a>
+      <a href="#/ozellikler" data-scroll="ozellikler" data-i18n="navFeatures">Özellikler</a>
+      <a href="#/ornekler" data-scroll="ornekler" data-i18n="navExamples">Örnekler</a>
+      <a href="#/blog" data-route="blog" data-i18n="navBlog">Blog &amp; Rehberler</a>
+      <a href="#/sss" data-route="faq" data-i18n="navFaq">S.S.S.</a>
     </nav>
     <div class="nav-actions">
+      <div id="langSwitch" class="lang-switch" role="group" aria-label="Dil seçimi">
+        <button type="button" data-lang="tr" aria-pressed="true">TR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
       <div id="userChip" class="user-chip" hidden>
         <img id="userAvatar" alt="" referrerpolicy="no-referrer">
         <span id="userName"></span>
-        <button type="button" id="logoutBtn" class="link">Çıkış</button>
+        <button type="button" id="logoutBtn" class="link" data-i18n="logout">Çıkış</button>
       </div>
-      <a href="#/giris" id="navLoginBtn" class="nav-btn secondary" data-route="login">Giriş Yap</a>
-      <a href="#/uygulama" id="navAppBtn" class="nav-btn primary">Uygulamaya Geç</a>
+      <a href="#/giris" id="navLoginBtn" class="nav-btn secondary" data-route="login" data-i18n="navLogin">Giriş Yap</a>
+      <a href="#/uygulama" id="navAppBtn" class="nav-btn primary" data-i18n="navApp">Uygulamaya Geç</a>
     </div>
   </div>
 </header>
@@ -99,17 +103,17 @@
 <main id="landing" hidden>
   <section class="hero">
     <div class="hero-copy">
-      <span class="pill">Reels · Shorts · TikTok için 1080p MP4</span>
-      <h1>Dakikalar içinde gerçekçi sohbet videoları kurgula.</h1>
-      <p class="lead">İkili veya grup konuşmaları yaz, saatleri otomatik ilerlet, tek tıkla <strong>gerçek zamanlı yazışma videosu</strong>, <strong>kaydırmalı video</strong> ya da <strong>sayfa sayfa PNG</strong> çıktısı al. Tamamen tarayıcında, sıfır montaj zahmetiyle.</p>
+      <span class="pill" data-i18n="heroPill">Reels · Shorts · TikTok için 1080p MP4</span>
+      <h1 data-i18n="heroH1">Dakikalar içinde gerçekçi sohbet videoları kurgula.</h1>
+      <p class="lead" data-i18n="heroLead" data-i18n-html="1">İkili veya grup konuşmaları yaz, saatleri otomatik ilerlet, tek tıkla <strong>gerçek zamanlı yazışma videosu</strong>, <strong>kaydırmalı video</strong> ya da <strong>sayfa sayfa PNG</strong> çıktısı al. Tamamen tarayıcında, sıfır montaj zahmetiyle.</p>
       <div class="hero-cta">
-        <a href="#/uygulama" class="primary cta-btn" data-go-app>Google ile Başla</a>
-        <a href="#/sss" class="ghost-btn" data-route="faq">30 Soruda WpRoll</a>
+        <a href="#/uygulama" class="primary cta-btn" data-go-app data-i18n="heroCta">Google ile Başla</a>
+        <a href="#/sss" class="ghost-btn" data-route="faq" data-i18n="heroFaqBtn">30 Soruda WpRoll</a>
       </div>
       <ul class="hero-stats" aria-label="Öne çıkan özellikler">
-        <li><b>1080×1920 Full HD</b><span>Dikey Reels &amp; Shorts MP4</span></li>
-        <li><b>30 Kişiye Kadar</b><span>Grup ve ikili sohbet desteği</span></li>
-        <li><b>%100 Tarayıcıda</b><span>Sunucuya video yükleme yok</span></li>
+        <li><b data-i18n="stat1Title">1080×1920 Full HD</b><span data-i18n="stat1Sub">Dikey Reels &amp; Shorts MP4</span></li>
+        <li><b data-i18n="stat2Title">30 Kişiye Kadar</b><span data-i18n="stat2Sub">Grup ve ikili sohbet desteği</span></li>
+        <li><b data-i18n="stat3Title">%100 Tarayıcıda</b><span data-i18n="stat3Sub">Sunucuya video yükleme yok</span></li>
       </ul>
     </div>
 
@@ -125,8 +129,8 @@
             <small id="heroScenarioKind"></small>
           </div>
           <div class="demo-controls">
-            <button type="button" id="heroReplay" class="mini-btn">Baştan Oynat</button>
-            <button type="button" id="heroUseTemplate" class="mini-btn accent">Editörde Aç</button>
+            <button type="button" id="heroReplay" class="mini-btn" data-i18n="heroReplay">Baştan Oynat</button>
+            <button type="button" id="heroUseTemplate" class="mini-btn accent" data-i18n="heroUseTemplate">Editörde Aç</button>
           </div>
         </div>
       </div>
@@ -135,91 +139,91 @@
 
   <section id="ozellikler" class="section">
     <div class="section-head">
-      <span class="pill">Tek Motor, Üç Çıktı</span>
-      <h2>Yazışmanı bir kez yaz, istediğin formatta dışa aktar.</h2>
-      <p>Önizleme, ekran görüntüsü ve MP4 video aynı çizim motorundan çıkar; gördüğün kare ile indirdiğin dosya birebir aynıdır.</p>
+      <span class="pill" data-i18n="featPill">Tek Motor, Üç Çıktı</span>
+      <h2 data-i18n="featH2">Yazışmanı bir kez yaz, istediğin formatta dışa aktar.</h2>
+      <p data-i18n="featLead">Önizleme, ekran görüntüsü ve MP4 video aynı çizim motorundan çıkar; gördüğün kare ile indirdiğin dosya birebir aynıdır.</p>
     </div>
     <div class="cards-3">
       <article class="feature-card">
-        <span class="badge red">Gerçek Zamanlı Video</span>
-        <h3>“Yazıyor…” efektli canlı akış</h3>
-        <p>Balonlar okuma hızına göre sırayla açılır. Karşı taraf yazarken üst başlıkta gerçekçi <em>“yazıyor…”</em> göstergesi belirir.</p>
+        <span class="badge red" data-i18n="feat1Badge">Gerçek Zamanlı Video</span>
+        <h3 data-i18n="feat1Title">“Yazıyor…” efektli canlı akış</h3>
+        <p data-i18n="feat1Desc">Balonlar okuma hızına göre sırayla açılır. Karşı taraf yazarken üst başlıkta gerçekçi <em>“yazıyor…”</em> göstergesi belirir.</p>
       </article>
       <article class="feature-card">
-        <span class="badge ink">Kaydırmalı Video</span>
-        <h3>Doğal parmak kaydırma fiziği</h3>
-        <p>Uzun sohbetler baştan sona, gözün okuma ritmine göre duraklayıp küçük fiskelerle kaydırılarak MP4’e dönüştürülür.</p>
+        <span class="badge ink" data-i18n="feat2Badge">Kaydırmalı Video</span>
+        <h3 data-i18n="feat2Title">Doğal parmak kaydırma fiziği</h3>
+        <p data-i18n="feat2Desc">Uzun sohbetler baştan sona, gözün okuma ritmine göre duraklayıp küçük fiskelerle kaydırılarak MP4’e dönüştürülür.</p>
       </article>
       <article class="feature-card">
-        <span class="badge green">Ekran Görüntüleri</span>
-        <h3>Balon bölmeyen sayfa PNG’leri</h3>
-        <p>Uzun konuşmaları balonları ortadan kesmeden akıllıca sayfalara böler; Instagram Carousel veya hikâye için tek tıkla indirirsin.</p>
+        <span class="badge green" data-i18n="feat3Badge">Ekran Görüntüleri</span>
+        <h3 data-i18n="feat3Title">Balon bölmeyen sayfa PNG’leri</h3>
+        <p data-i18n="feat3Desc">Uzun konuşmaları balonları ortadan kesmeden akıllıca sayfalara böler; Instagram Carousel veya hikâye için tek tıkla indirirsin.</p>
       </article>
     </div>
   </section>
 
   <section id="ornekler" class="section showcase-section">
     <div class="section-head">
-      <span class="pill">Uygulama İle Üretildi</span>
-      <h2>Kendi motoruyla hazırlanmış hayali yazışmalar</h2>
-      <p>Aşağıdaki tüm önizlemeler sahte görsel değil; doğrudan WpRoll’un canlı çizim motoruyla tarayıcında üretiliyor.</p>
+      <span class="pill" data-i18n="exPill">Uygulama İle Üretildi</span>
+      <h2 data-i18n="exH2">Kendi motoruyla hazırlanmış hayali yazışmalar</h2>
+      <p data-i18n="exLead">Aşağıdaki tüm önizlemeler sahte görsel değil; doğrudan WpRoll’un canlı çizim motoruyla tarayıcında üretiliyor.</p>
     </div>
     <div id="showcaseGrid" class="showcase-grid"></div>
   </section>
 
   <section class="section steps-section">
     <div class="section-head">
-      <span class="pill">3 Adımda Hazır</span>
-      <h2>Kurulumdan yayına iki dakika</h2>
+      <span class="pill" data-i18n="stepsPill">3 Adımda Hazır</span>
+      <h2 data-i18n="stepsH2">Kurulumdan yayına iki dakika</h2>
     </div>
     <div class="cards-3">
       <div class="step-card">
         <span class="step-num">01</span>
-        <h3>Kişileri ve saati seç</h3>
-        <p>İkili sohbet ya da 30 kişiye kadar grup kur. İsimleri, profil fotoğraflarını ve başlangıç saatini belirle.</p>
+        <h3 data-i18n="step1Title">Kişileri ve saati seç</h3>
+        <p data-i18n="step1Desc">İkili sohbet ya da 30 kişiye kadar grup kur. İsimleri, profil fotoğraflarını ve başlangıç saatini belirle.</p>
       </div>
       <div class="step-card">
         <span class="step-num">02</span>
-        <h3>Diyaloğu akıcı yaz</h3>
-        <p>Enter ile gönder, araya mesaj ekle, istediğin mesajın saatini çapa olarak sabitle. Her 6 mesajda saat otomatik 1 dk ilerler.</p>
+        <h3 data-i18n="step2Title">Diyaloğu akıcı yaz</h3>
+        <p data-i18n="step2Desc">Enter ile gönder, araya mesaj ekle, istediğin mesajın saatini çapa olarak sabitle. Her 6 mesajda saat otomatik 1 dk ilerler.</p>
       </div>
       <div class="step-card">
         <span class="step-num">03</span>
-        <h3>Ayarları seç ve indir</h3>
-        <p>1080×1920 dikey Full HD kadrajda, 10/30/60 FPS ve 4 farklı okuma hızıyla MP4 ya da PNG al.</p>
+        <h3 data-i18n="step3Title">Ayarları seç ve indir</h3>
+        <p data-i18n="step3Desc">1080×1920 dikey Full HD kadrajda, 10/30/60 FPS ve 4 farklı okuma hızıyla MP4 ya da PNG al.</p>
       </div>
     </div>
   </section>
 
   <section class="section usecases-section">
     <div class="section-head">
-      <span class="pill">Kullanım Alanları</span>
-      <h2>Sohbet kurguları nerelerde kullanılır?</h2>
-      <p>Komedi skeçlerinden performans reklamlarına, yabancı dil eğitiminden podcast kesitlerine kadar diyalog formatının en çok izlendiği alanlar.</p>
+      <span class="pill" data-i18n="usePill">Kullanım Alanları</span>
+      <h2 data-i18n="useH2">Sohbet kurguları nerelerde kullanılır?</h2>
+      <p data-i18n="useLead">Komedi skeçlerinden performans reklamlarına, yabancı dil eğitiminden podcast kesitlerine kadar diyalog formatının en çok izlendiği alanlar.</p>
     </div>
     <div id="useCasesGrid" class="usecases-grid"></div>
   </section>
 
   <section class="section blog-preview-section">
     <div class="section-head">
-      <span class="pill">Veriye Dayalı İçerikler &amp; SEO Rehberi</span>
-      <h2>Rakamlarla kısa video ekonomisi ve sohbet formatı</h2>
-      <p>YouTube Shorts, TikTok ve Instagram Reels’te komik sohbet videolarının neden milyonlarca izlendiğini gerçek sektör verileriyle inceleyin.</p>
+      <span class="pill" data-i18n="blogPrevPill">Veriye Dayalı İçerikler &amp; SEO Rehberi</span>
+      <h2 data-i18n="blogPrevH2">Rakamlarla kısa video ekonomisi ve sohbet formatı</h2>
+      <p data-i18n="blogPrevLead">YouTube Shorts, TikTok ve Instagram Reels’te komik sohbet videolarının neden milyonlarca izlendiğini gerçek sektör verileriyle inceleyin.</p>
     </div>
     <div id="landingBlogGrid" class="blog-grid"></div>
     <div class="section-foot">
-      <a href="#/blog" class="ghost-btn" data-route="blog">Tüm Blog Yazılarını ve Anahtar Kelime Rehberini Gör</a>
+      <a href="#/blog" class="ghost-btn" data-route="blog" data-i18n="blogPrevBtn">Tüm Blog Yazılarını ve Anahtar Kelime Rehberini Gör</a>
     </div>
   </section>
 
   <section class="cta-banner">
     <div>
-      <h2>İlk sohbet kurgunu şimdi oluştur.</h2>
-      <p>Google hesabınla saniyeler içinde giriş yap, editörü aç ve ilk videonu üret.</p>
+      <h2 data-i18n="ctaH2">İlk sohbet kurgunu şimdi oluştur.</h2>
+      <p data-i18n="ctaLead">Google hesabınla saniyeler içinde giriş yap, editörü aç ve ilk videonu üret.</p>
     </div>
     <div class="cta-banner-actions">
-      <a href="#/uygulama" class="primary cta-btn" data-go-app>Google ile Giriş Yap</a>
-      <a href="#/sss" class="ghost-btn light" data-route="faq">Sık Sorulan Sorular</a>
+      <a href="#/uygulama" class="primary cta-btn" data-go-app data-i18n="ctaBtn1">Google ile Giriş Yap</a>
+      <a href="#/sss" class="ghost-btn light" data-route="faq" data-i18n="ctaBtn2">Sık Sorulan Sorular</a>
     </div>
   </section>
 </main>
@@ -227,30 +231,30 @@
 <main id="faq" hidden>
   <div class="faq-wrap">
     <header class="faq-header">
-      <span class="pill">Yardım Merkezi</span>
-      <h1>Sık Sorulan Sorular</h1>
-      <p>WpRoll’un çalışma mantığı, video dışa aktarma, gizlilik ve hesap kullanımı hakkında en çok merak edilen 30 soru ve yanıtı.</p>
+      <span class="pill" data-i18n="faqPill">Yardım Merkezi</span>
+      <h1 data-i18n="faqH1">Sık Sorulan Sorular</h1>
+      <p data-i18n="faqLead">WpRoll’un çalışma mantığı, video dışa aktarma, gizlilik ve hesap kullanımı hakkında en çok merak edilen 30 soru ve yanıtı.</p>
       <div class="faq-tools">
-        <input type="search" id="faqSearch" placeholder="Sorularda ara (örn: MP4, grup, saat, Google, gizlilik…)" aria-label="Sık sorulan sorularda ara">
+        <input type="search" id="faqSearch" data-i18n-ph="faqSearchPh" placeholder="Sorularda ara (örn: MP4, grup, saat, Google, gizlilik…)" aria-label="Sık sorulan sorularda ara">
         <div id="faqCats" class="faq-cats" role="tablist" aria-label="Soru kategorileri"></div>
       </div>
     </header>
     <div id="faqList" class="faq-list"></div>
-    <p id="faqEmpty" class="faq-empty" hidden>Aramanla eşleşen bir soru bulunamadı.</p>
+    <p id="faqEmpty" class="faq-empty" hidden data-i18n="faqEmpty">Aramanla eşleşen bir soru bulunamadı.</p>
   </div>
 </main>
 
 <main id="blog" hidden>
   <div class="blog-wrap">
     <header class="blog-header">
-      <span class="pill">Blog · Veri Analizleri · Kullanım Rehberleri</span>
-      <h1>WpRoll Akademi &amp; Kısa Video Verileri</h1>
-      <p>YouTube Shorts, TikTok ve Instagram Reels’te komedi ve diyalog videolarının izlenme dinamikleri, gerçek platform istatistikleri ve içerik üretim rehberleri.</p>
+      <span class="pill" data-i18n="blogPill">Blog · Veri Analizleri · Kullanım Rehberleri</span>
+      <h1 data-i18n="blogH1">WpRoll Akademi &amp; Kısa Video Verileri</h1>
+      <p data-i18n="blogLead">YouTube Shorts, TikTok ve Instagram Reels’te komedi ve diyalog videolarının izlenme dinamikleri, gerçek platform istatistikleri ve içerik üretim rehberleri.</p>
       <div class="blog-metrics" aria-label="Sektör istatistikleri">
-        <div class="metric-box"><strong>200 Milyar+</strong><span>YouTube Shorts günlük izlenme (Cannes Lions 2025)</span></div>
-        <div class="metric-box"><strong>~35 Saat/Ay</strong><span>TikTok kullanıcı başına aylık ortalama süre (DataReportal)</span></div>
-        <div class="metric-box"><strong>%58+</strong><span>Sosyal medyada kısa videonun toplam süre payı</span></div>
-        <div class="metric-box"><strong>2,5×</strong><span>Kısa videonun uzun formata göre etkileşim avantajı</span></div>
+        <div class="metric-box"><strong>200 Milyar+</strong><span data-i18n="m1Desc">YouTube Shorts günlük izlenme (Cannes Lions 2025)</span></div>
+        <div class="metric-box"><strong>~35 Saat/Ay</strong><span data-i18n="m2Desc">TikTok kullanıcı başına aylık ortalama süre (DataReportal)</span></div>
+        <div class="metric-box"><strong>%58+</strong><span data-i18n="m3Desc">Sosyal medyada kısa videonun toplam süre payı</span></div>
+        <div class="metric-box"><strong>2,5×</strong><span data-i18n="m4Desc">Kısa videonun uzun formata göre etkileşim avantajı</span></div>
       </div>
     </header>
 
@@ -258,8 +262,8 @@
     <div id="blogList" class="blog-articles"></div>
 
     <section class="seo-keywords-box" aria-labelledby="kwTitle">
-      <h2 id="kwTitle">Arama Trendleri ve İçerik Üreticisi Anahtar Kelimeleri</h2>
-      <p>WpRoll’u keşfeden kullanıcıların ve video üreticilerinin en sık aradığı konular:</p>
+      <h2 id="kwTitle" data-i18n="kwTitle">Arama Trendleri ve İçerik Üreticisi Anahtar Kelimeleri</h2>
+      <p data-i18n="kwLead">WpRoll’u keşfeden kullanıcıların ve video üreticilerinin en sık aradığı konular:</p>
       <div id="seoKeywordTags" class="keyword-cloud"></div>
     </section>
   </div>
@@ -270,10 +274,10 @@
     <div class="login-brand">
       <img src="assets/wproll-icon.jpg" alt="WpRoll" class="login-logo-img">
       <span class="brand-word large"><b>Wp</b><span>Roll</span></span>
-      <small class="brand-sub">SOHBETTEN VİDEO OLUŞTURUCU</small>
+      <small class="brand-sub" data-i18n="brandSub">SOHBETTEN VİDEO OLUŞTURUCU</small>
     </div>
-    <h1>WpRoll’a Giriş Yap</h1>
-    <p>Editöre geçmek, sohbet kurguları oluşturmak ve Full HD MP4 / PNG çıktılar almak için Google hesabınla devam et.</p>
+    <h1 data-i18n="loginH1">WpRoll’a Giriş Yap</h1>
+    <p data-i18n="loginLead">Editöre geçmek, sohbet kurguları oluşturmak ve Full HD MP4 / PNG çıktılar almak için Google hesabınla devam et.</p>
     <div id="googleBtnWrap" class="google-btn-wrap"></div>
     <button type="button" id="googleFallbackBtn" class="google-btn">
       <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
@@ -285,7 +289,7 @@
       <span>Google ile devam et</span>
     </button>
     <p id="loginHint" class="login-hint"></p>
-    <a href="#/" class="link" data-route="landing">Ana sayfaya dön</a>
+    <a href="#/" class="link" data-route="landing" data-i18n="loginBack">Ana sayfaya dön</a>
   </section>
 </main>
 
@@ -338,94 +342,94 @@
     <header class="wb-header">
       <div>
         <h1 id="title"></h1>
-        <small id="wbSubtitle">Tek ekranda kişi ekle, mesaj yaz, önizle ve 1080×1920 MP4 indir.</small>
+        <small id="wbSubtitle" data-i18n="wbSubtitle">Tek ekranda kişi ekle, mesaj yaz, önizle ve 1080×1920 MP4 indir.</small>
       </div>
       <div class="wb-header-actions">
-        <button type="button" class="link" id="editSetup">Gelişmiş kurulum</button>
-        <button type="button" class="mini-btn" id="reset">+ Yeni sohbet</button>
+        <button type="button" class="link" id="editSetup" data-i18n="editSetup">Gelişmiş kurulum</button>
+        <button type="button" class="mini-btn" id="reset" data-i18n="resetBtn">+ Yeni sohbet</button>
       </div>
     </header>
 
     <section class="wb-card" aria-labelledby="partTitle">
       <div class="wb-card-head">
-        <h2 id="partTitle">Katılımcılar</h2>
-        <label class="inline-time">Başlangıç
+        <h2 id="partTitle" data-i18n="partTitle">Katılımcılar</h2>
+        <label class="inline-time"><span data-i18n="startTimeLbl">Başlangıç</span>
           <input type="time" id="quickStart" aria-label="Başlangıç saati">
         </label>
       </div>
       <div id="quickGroupRow" class="quick-group-row" hidden></div>
       <div id="quickPeople" class="quick-people"></div>
       <div class="wb-card-foot">
-        <button type="button" id="addPersonBtn" class="mini-btn">+ Kişi ekle</button>
-        <small>Fotoğrafa tıkla değiştir, ismi doğrudan düzenle.</small>
+        <button type="button" id="addPersonBtn" class="mini-btn" data-i18n="addPersonBtn">+ Kişi ekle</button>
+        <small data-i18n="partHint">Fotoğrafa tıkla değiştir, ismi doğrudan düzenle.</small>
       </div>
     </section>
 
     <section class="wb-card" aria-labelledby="msgTitle">
       <div class="wb-card-head">
-        <h2 id="msgTitle">Mesajlar</h2>
-        <button type="button" id="toggleImport" class="mini-btn">Metinden / AI’dan İçe Aktar</button>
+        <h2 id="msgTitle" data-i18n="msgTitle">Mesajlar</h2>
+        <button type="button" id="toggleImport" class="mini-btn" data-i18n="toggleImport">Metinden / AI’dan İçe Aktar</button>
       </div>
 
       <div id="importBox" class="import-box" hidden>
-        <label class="field">Toplu diyalog yapıştır (ör. <code>Ben: Selam</code> / <code>Ahmet: Merhaba</code>)
+        <label class="field"><span data-i18n="importLbl">Toplu diyalog yapıştır (ör. Ben: Selam / Ahmet: Merhaba)</span>
           <textarea id="importText" rows="5" placeholder="Ahmet: Selam, kira dönemi yaklaşıyor da.&#10;Ben: Buyurun Kemal Bey dinliyorum.&#10;Ahmet: Bu ay 28 bin yapalım diyorum."></textarea>
         </label>
         <div class="import-actions">
-          <button type="button" id="runImport" class="mini-btn accent">Sohbete Aktar</button>
-          <button type="button" id="copyAiPrompt" class="mini-btn">ChatGPT İstemi Kopyala</button>
-          <button type="button" id="closeImport" class="link">Kapat</button>
+          <button type="button" id="runImport" class="mini-btn accent" data-i18n="runImport">Sohbete Aktar</button>
+          <button type="button" id="copyAiPrompt" class="mini-btn" data-i18n="copyAiPrompt">ChatGPT İstemi Kopyala</button>
+          <button type="button" id="closeImport" class="link" data-i18n="closeImport">Kapat</button>
         </div>
       </div>
 
       <div class="speaker-wrap">
-        <span class="field-label">Kim yazıyor:</span>
+        <span class="field-label" data-i18n="speakerLbl">Kim yazıyor:</span>
         <div id="speakerPills" class="speaker-pills" role="radiogroup" aria-label="Yazan kişi"></div>
       </div>
 
       <form id="composer">
         <p id="mode"><span></span><button type="button" id="cancelMode" class="link">Vazgeç</button></p>
         <select id="who" class="vh" aria-label="Yazan kişi"></select>
-        <textarea id="text" rows="2" placeholder="Mesaj yaz (Enter gönderir, Shift+Enter alt satır)" aria-label="Mesaj" enterkeyhint="send"></textarea>
+        <textarea id="text" rows="2" data-i18n-ph="msgPh" placeholder="Mesaj yaz (Enter gönderir, Shift+Enter alt satır)" aria-label="Mesaj" enterkeyhint="send"></textarea>
         <div class="composer-bar">
           <input type="time" id="time" aria-label="Mesaj saati, boş bırakılırsa otomatik" title="Boş bırakırsan saat otomatik hesaplanır">
-          <button class="primary" id="send" aria-label="Mesaj ekle">Mesaj Ekle</button>
+          <button class="primary" id="send" aria-label="Mesaj ekle" data-i18n="sendBtn">Mesaj Ekle</button>
         </div>
       </form>
     </section>
 
     <section class="wb-card" aria-labelledby="outTitle">
-      <h2 id="outTitle">Oynatma ve Çıktı (1080×1920)</h2>
+      <h2 id="outTitle" data-i18n="outTitle">Oynatma ve Çıktı (1080×1920)</h2>
       <div class="options">
-        <label class="field">Kare hızı
+        <label class="field"><span data-i18n="fpsLbl">Kare hızı</span>
           <select id="fps"><option>10</option><option>30</option><option>60</option></select>
         </label>
-        <label class="field">Okuma hızı
+        <label class="field"><span data-i18n="speedLbl">Okuma hızı</span>
           <select id="speed">
-            <option value="0.7">Yavaş</option>
-            <option value="1" selected>Normal</option>
-            <option value="1.4">Hızlı</option>
-            <option value="2">Çok hızlı</option>
+            <option value="0.7" data-i18n="spSlow">Yavaş</option>
+            <option value="1" selected data-i18n="spNorm">Normal</option>
+            <option value="1.4" data-i18n="spFast">Hızlı</option>
+            <option value="2" data-i18n="spVFast">Çok hızlı</option>
           </select>
         </label>
       </div>
       <div id="exports">
-        <button type="button" data-kind="live"><b>Gerçek zamanlı yazışma (MP4)</b><small>Balonlar “yazıyor…” efektiyle sırayla açılır</small><output></output></button>
-        <button type="button" data-kind="scroll"><b>Kaydırmalı video (MP4)</b><small>Biten sohbet baştan sona kaydırılır</small><output></output></button>
-        <button type="button" data-kind="shots"><b>Ekran görüntüleri (PNG)</b><small>Balon bölmeyen sayfa sayfa görseller</small><output></output></button>
+        <button type="button" data-kind="live"><b data-i18n="expLiveTitle">Gerçek zamanlı yazışma (MP4)</b><small data-i18n="expLiveSub">Balonlar “yazıyor…” efektiyle sırayla açılır</small><output></output></button>
+        <button type="button" data-kind="scroll"><b data-i18n="expScrollTitle">Kaydırmalı video (MP4)</b><small data-i18n="expScrollSub">Biten sohbet baştan sona kaydırılır</small><output></output></button>
+        <button type="button" data-kind="shots"><b data-i18n="expShotsTitle">Ekran görüntüleri (PNG)</b><small data-i18n="expShotsSub">Balon bölmeyen sayfa sayfa görseller</small><output></output></button>
       </div>
       <div id="busy" hidden>
         <progress id="bar" max="1" value="0" aria-label="Video hazırlanıyor"></progress>
-        <button type="button" class="link" id="stop">Durdur</button>
+        <button type="button" class="link" id="stop" data-i18n="stopBtn">Durdur</button>
       </div>
       <p id="error" role="alert"></p>
       <div id="result"></div>
     </section>
 
     <section id="editorHistory" class="wb-card history-box" aria-labelledby="histTitle">
-      <h2 id="histTitle">Geçmiş konuşmalar</h2>
+      <h2 id="histTitle" data-i18n="histTitle">Geçmiş konuşmalar</h2>
       <div id="editorHistoryList" class="history-list"></div>
-      <p id="historyEmpty" class="hint" hidden>Henüz kayıtlı geçmiş konuşma yok.</p>
+      <p id="historyEmpty" class="hint" hidden data-i18n="histEmpty">Henüz kayıtlı geçmiş konuşma yok.</p>
     </section>
   </section>
 
@@ -433,15 +437,15 @@
     <div id="phone">
       <canvas id="view" aria-hidden="true"></canvas>
       <div id="scroller"><ol id="hits"></ol></div>
-      <p id="empty">Soldan ilk mesajı yaz veya “Metinden / AI’dan İçe Aktar” ile hızlıca başlat.</p>
+      <p id="empty" data-i18n="stageEmpty">Soldan ilk mesajı yaz veya “Metinden / AI’dan İçe Aktar” ile hızlıca başlat.</p>
     </div>
     <div class="stage-actions">
-      <button type="button" id="playPreview" class="mini-btn">▶ Animasyonu Oynat</button>
-      <button type="button" id="quickExportLive" class="mini-btn accent">MP4 İndir</button>
-      <button type="button" id="stopPreview" class="mini-btn" hidden>Durdur</button>
+      <button type="button" id="playPreview" class="mini-btn" data-i18n="playPreview">▶ Animasyonu Oynat</button>
+      <button type="button" id="quickExportLive" class="mini-btn accent" data-i18n="quickExport">MP4 İndir</button>
+      <button type="button" id="stopPreview" class="mini-btn" hidden data-i18n="stopPreview">Durdur</button>
     </div>
   </section>
-  <div id="toast" role="status" hidden><span>Mesaj silindi.</span><button type="button" class="link" id="undo">Geri al</button></div>
+  <div id="toast" role="status" hidden><span data-i18n="toastMsg">Mesaj silindi.</span><button type="button" class="link" id="undo" data-i18n="undoBtn">Geri al</button></div>
 </main>
 
 <script src="vendor/mediabunny.min.js"></script>
@@ -450,6 +454,7 @@
 <script src="app.js"></script>
 <script src="showcase.js"></script>
 <script src="seo-content.js"></script>
+<script src="i18n.js"></script>
 <script src="auth.js"></script>
 </body>
 </html>

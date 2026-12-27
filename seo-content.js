@@ -163,8 +163,9 @@ let activeBlogCat = 'Tümü';
 function renderUseCases() {
   const grid = $('useCasesGrid');
   if (!grid) return;
+  const items = window.getActiveUseCases?.() || USE_CASES;
   grid.replaceChildren(
-    ...USE_CASES.map(u => {
+    ...items.map(u => {
       const card = document.createElement('article');
       card.className = 'usecase-card';
       card.innerHTML = `<span class="badge">${u.badge}</span><h3></h3><p></p>`;
@@ -178,11 +179,13 @@ function renderUseCases() {
 function renderLandingBlogs() {
   const grid = $('landingBlogGrid');
   if (!grid) return;
+  const posts = window.getActiveBlogs?.() || BLOG_POSTS;
+  const readMore = window.t ? window.t('Yazıyı oku →', 'Read article →') : 'Yazıyı oku →';
   grid.replaceChildren(
-    ...BLOG_POSTS.slice(0, 3).map(post => {
+    ...posts.slice(0, 3).map(post => {
       const card = document.createElement('article');
       card.className = 'blog-card';
-      card.innerHTML = `<div class="blog-card-top"><span class="badge ink"></span><small></small></div><h3></h3><p></p><a href="#/blog" class="link">Yazıyı oku →</a>`;
+      card.innerHTML = `<div class="blog-card-top"><span class="badge ink"></span><small></small></div><h3></h3><p></p><a href="#/blog" class="link">${readMore}</a>`;
       card.querySelector('.badge').textContent = post.cat;
       card.querySelector('small').textContent = post.readTime;
       card.querySelector('h3').textContent = post.title;
@@ -198,7 +201,10 @@ function renderBlogPage() {
   const kwWrap = $('seoKeywordTags');
   if (!cats || !list) return;
 
-  const allCats = ['Tümü', ...new Set(BLOG_POSTS.map(p => p.cat))];
+  const posts = window.getActiveBlogs?.() || BLOG_POSTS;
+  const allLabel = window.t ? window.t('Tümü', 'All') : 'Tümü';
+  const allCats = [allLabel, ...new Set(posts.map(p => p.cat))];
+  if (!allCats.includes(activeBlogCat)) activeBlogCat = allLabel;
   cats.replaceChildren(
     ...allCats.map(c => {
       const b = document.createElement('button');
@@ -210,7 +216,7 @@ function renderBlogPage() {
     })
   );
 
-  const items = BLOG_POSTS.filter(p => activeBlogCat === 'Tümü' || p.cat === activeBlogCat);
+  const items = posts.filter(p => activeBlogCat === allLabel || p.cat === activeBlogCat);
   list.replaceChildren(
     ...items.map(post => {
       const art = document.createElement('article');
@@ -243,9 +249,10 @@ function renderBlogPage() {
     })
   );
 
-  if (kwWrap && !kwWrap.children.length) {
+  if (kwWrap) {
+    const kws = window.getActiveKeywords?.() || SEO_KEYWORDS;
     kwWrap.replaceChildren(
-      ...SEO_KEYWORDS.map(k => {
+      ...kws.map(k => {
         const s = document.createElement('span');
         s.className = 'kw-pill';
         s.textContent = k;

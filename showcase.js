@@ -153,7 +153,8 @@ let heroPlan = null;
 
 async function startHeroScenario(index) {
   heroIndex = index;
-  const sc = SCENARIOS[index];
+  const list = window.getActiveScenarios?.() || SCENARIOS;
+  const sc = list[index];
   if (!sc) return;
 
   const tabs = document.querySelectorAll('#heroTabs button');
@@ -191,14 +192,15 @@ async function startHeroScenario(index) {
 async function renderShowcaseGrid() {
   const grid = $('showcaseGrid');
   if (!grid) return;
+  const list = window.getActiveScenarios?.() || SCENARIOS;
   await Promise.all([
-    ...SCENARIOS.map(s => loadPhotos(s.project)),
+    ...list.map(s => loadPhotos(s.project)),
     document.fonts.load('48px "Roboto Variable"', 'ağ'),
     document.fonts.load('500 48px "Roboto Variable"', 'ağ'),
   ]);
 
   grid.replaceChildren(
-    ...SCENARIOS.map((sc, idx) => {
+    ...list.map((sc, idx) => {
       const card = document.createElement('article');
       card.className = 'showcase-card';
 
@@ -222,8 +224,8 @@ async function renderShowcaseGrid() {
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'mini-btn accent';
-      btn.textContent = 'Bu kurguyu editörde aç';
-      btn.onclick = () => window.openTemplateWithAuth(SCENARIOS[idx].project);
+      btn.textContent = window.t ? window.t('Bu kurguyu editörde aç', 'Open this script in editor') : 'Bu kurguyu editörde aç';
+      btn.onclick = () => window.openTemplateWithAuth((window.getActiveScenarios?.() || SCENARIOS)[idx].project);
 
       body.append(btn);
       card.append(wrap, body);
@@ -232,24 +234,25 @@ async function renderShowcaseGrid() {
   );
 }
 
-function initShowcase() {
+function initShowcase(forceRebuild = false) {
   const tabs = $('heroTabs');
-  if (tabs && !tabs.children.length) {
+  const list = window.getActiveScenarios?.() || SCENARIOS;
+  if (tabs && (forceRebuild || !tabs.children.length)) {
     tabs.replaceChildren(
-      ...SCENARIOS.map((sc, i) => {
+      ...list.map((sc, i) => {
         const b = document.createElement('button');
         b.type = 'button';
         b.role = 'tab';
         b.textContent = sc.label;
-        b.setAttribute('aria-selected', String(i === 0));
+        b.setAttribute('aria-selected', String(i === heroIndex));
         b.onclick = () => startHeroScenario(i);
         return b;
       })
     );
   }
   $('heroReplay').onclick = () => { heroStart = performance.now(); };
-  $('heroUseTemplate').onclick = () => window.openTemplateWithAuth(SCENARIOS[heroIndex].project);
-  startHeroScenario(0);
+  $('heroUseTemplate').onclick = () => window.openTemplateWithAuth((window.getActiveScenarios?.() || SCENARIOS)[heroIndex].project);
+  startHeroScenario(heroIndex);
   renderShowcaseGrid();
 }
 
@@ -413,25 +416,25 @@ function renderFaq() {
   const list = $('faqList'), cats = $('faqCats'), search = $('faqSearch');
   if (!list || !cats) return;
 
-  const allCats = ['Tümü', ...new Set(FAQS.map(f => f.cat))];
-  if (!cats.children.length) {
-    cats.replaceChildren(
-      ...allCats.map(c => {
-        const b = document.createElement('button');
-        b.type = 'button';
-        b.textContent = c;
-        b.setAttribute('aria-selected', String(c === activeFaqCat));
-        b.onclick = () => { activeFaqCat = c; renderFaq(); };
-        return b;
-      })
-    );
-  } else {
-    [...cats.children].forEach(b => b.setAttribute('aria-selected', String(b.textContent === activeFaqCat)));
-  }
+  const faqs = window.getActiveFaqs?.() || FAQS;
+  const allLabel = window.t ? window.t('Tümü', 'All') : 'Tümü';
+  const allCats = [allLabel, ...new Set(faqs.map(f => f.cat))];
+  if (!allCats.includes(activeFaqCat)) activeFaqCat = allLabel;
+
+  cats.replaceChildren(
+    ...allCats.map(c => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = c;
+      b.setAttribute('aria-selected', String(c === activeFaqCat));
+      b.onclick = () => { activeFaqCat = c; renderFaq(); };
+      return b;
+    })
+  );
 
   const q = (search?.value || '').trim().toLocaleLowerCase('tr');
-  const filtered = FAQS.filter(item =>
-    (activeFaqCat === 'Tümü' || item.cat === activeFaqCat) &&
+  const filtered = faqs.filter(item =>
+    (activeFaqCat === allLabel || item.cat === activeFaqCat) &&
     (!q || item.q.toLocaleLowerCase('tr').includes(q) || item.a.toLocaleLowerCase('tr').includes(q))
   );
 

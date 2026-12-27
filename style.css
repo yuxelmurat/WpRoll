@@ -218,6 +218,15 @@ progress { width: 100%; accent-color: var(--rec); }
 .nav-links a:hover, .nav-links a.active { color: var(--ink); }
 .nav-links a.active { border-bottom-color: var(--ink); font-weight: 600; }
 .nav-actions { display: flex; align-items: center; gap: 10px; }
+.lang-switch {
+  display: inline-flex; padding: 2px; border-radius: 8px;
+  background: #fff; border: 1px solid var(--line);
+}
+.lang-switch button {
+  border: 0; background: none; padding: 5px 9px; border-radius: 6px;
+  font-size: 12px; font-weight: 700; color: var(--soft);
+}
+.lang-switch button[aria-pressed="true"] { background: var(--ink); color: #fff; }
 .nav-btn {
   display: inline-flex; align-items: center; justify-content: center;
   min-height: 38px; padding: 0 16px; border-radius: 8px;
