@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "roboto",
+        "createdAt": "2026-12-26T12:50:57.964Z",
+        "reason": "Claude decided, not user confirmed: Android WhatsApp uses Roboto; the canvas chat in render.js needs it to look real"
+      }
+    ]
+  }
+}

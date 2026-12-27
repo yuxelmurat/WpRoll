@@ -1,0 +1,13 @@
+{
+  "name": "sohbet-kurgu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sohbet Kurgu SaaS — Gerçekçi sohbet videoları ve ekran görüntüleri",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4"
+  }
+}
